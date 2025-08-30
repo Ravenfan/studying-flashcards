@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spanish & English Flashcards</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header-container">
+      <h1>Flashcards</h1>
+      <button id="uploadBtn" title="Add CSV" class="plus-btn">+</button>
+      <input type="file" id="csvInput" accept=".csv" style="display: none" />
+    </div>
+
+    <!-- Spanish Section -->
+    <section id="spanish-section" class="flashcards-section">
+      <h2>Spanish Flashcards</h2>
+      <div id="spanish-container"></div>
+    </section>
+
+    <!-- English Section -->
+    <section id="english-section" class="flashcards-section">
+      <h2>English Flashcards</h2>
+      <div id="english-container"></div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>

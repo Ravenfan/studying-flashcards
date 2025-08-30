@@ -1,0 +1,207 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #fff8f0; /* pastel peach */
+  scroll-behavior: smooth;
+}
+
+/* Center the section headers */
+.flashcards-section h2 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #7d5ba6; /* lavender like your terms */
+}
+
+.flashcards-section h1 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #7d5ba6; /* lavender like your terms */
+}
+.main-title {
+  display: inline-block;
+  text-align: center;
+  width: 100%;
+}
+
+/* + button stays top-right */
+.plus-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  border: none;
+  background: #ffb6c1;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+/* Section headers */
+.flashcards-section h2 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #7d5ba6;
+}
+.header-container {
+  position: relative; /* container for absolute positioning */
+  background-color: #fde2f3; /* pastel pink */
+  padding: 15px 20px;
+  text-align: center; /* centers h1 */
+}
+
+.header-container h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+.plus-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  border: none;
+  background: #ffb6c1;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+.header-container {
+  display: flex;
+  justify-content: center; /* centers header horizontally */
+  align-items: center; /* vertically aligns items in the container */
+  position: relative; /* for the button to be absolute */
+  background-color: #fde2f3; /* pastel pink */
+  padding: 15px 20px;
+}
+
+/* main header text */
+.header-container h1 {
+  margin: 0;
+  font-size: 2em;
+  text-align: center;
+  flex: 1; /* takes up remaining space to center properly */
+}
+
+/* plus button stays top-right */
+.plus-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  border: none;
+  background: #ffb6c1;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+/* Section headers */
+.flashcards-section h2 {
+  text-align: center;
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #7d5ba6;
+}
+
+/* Adjust the + button to stay top-right */
+.plus-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  border: none;
+  background: #ffb6c1;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.flashcards-section h2 {
+  text-align: center;
+  font-size: 2em; /* optional: adjust size */
+  margin-bottom: 20px; /* space between title and first card */
+  color: #7d5ba6; /* lavender text like your terms */
+}
+
+.plus-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.5rem;
+  border: none;
+  background: #ffb6c1;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+}
+
+.flashcards-section {
+  min-height: 100vh;
+  padding-top: 80px;
+}
+
+.flashcard {
+  background: #fde2f3; /* pastel pink */
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s;
+}
+
+.flashcard:hover {
+  transform: translateY(-5px);
+}
+
+.term {
+  font-weight: 700;
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  color: #7d5ba6; /* lavender */
+  text-align: center;
+}
+
+.options button {
+  display: block;
+  margin: 8px 0;
+  padding: 12px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #ffc8dd;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 500;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.options button:hover {
+  background-color: #fff1b6; /* pastel yellow */
+  color: #7d5ba6;
+}
+
+.answer {
+  margin-top: 12px;
+  font-weight: 600;
+  padding: 8px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.correct {
+  background-color: #b6f0e2; /* pastel mint */
+  color: #2e8b57;
+}
+
+.incorrect {
+  background-color: #ffd1dc; /* pastel pink for wrong */
+  color: #b22222;
+}
